@@ -37,8 +37,8 @@ El 26 de noviembre de 2026 se compararon las 93 filas de la base con ese PDF: co
 Descarga o clona el repositorio y deja `catalogo_bancos.py` y `catalogo_bancos.sqlite` en la misma carpeta:
 
 ```bash
-git clone https://github.com/Magdalenua/catalogo_oficial_bancos_mx.git
-cd catalogo_oficial_bancos_mx
+git clone https://github.com/Magdalenua/catalogo-bancos-mexico.git
+cd catalogo-bancos-mexico
 ```
 
 ## Uso
