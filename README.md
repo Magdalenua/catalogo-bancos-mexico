@@ -118,7 +118,6 @@ La tabla virtual `bancos_fts` (FTS5) se usa para la búsqueda por palabras. Guar
 
 ## Lista de claves de bancos de México
 
-Catálogo histórico: verifica la vigencia de cada clave antes de usarla.
 
 | Clave | Nombre corto | Nombre o razón social |
 |---|---|---|
